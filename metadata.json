@@ -1,0 +1,8 @@
+{
+  "name": ".nobody — PaperworkOS",
+  "description": "PaperworkOS is an AI-powered personal paperwork operating system to securely store, understand, retrieve, manage, and prepare your personal documents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
